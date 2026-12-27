@@ -1,0 +1,12 @@
+node_modules/
+.openai/
+dist/app.js
+.env
+.env.*
+*.log
+.DS_Store
+# Local experiment, project, and journal exports
+Labion*.json
+Labion*.csv
+Labion*.html
+Labion*.xyz

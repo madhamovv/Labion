@@ -1,0 +1,23 @@
+{
+  "name": "labion",
+  "version": "4.0.1",
+  "private": true,
+  "description": "Browser physics and chemistry lab with individual assignments and portable journals",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "node tests.js",
+    "build": "esbuild app.js --bundle --minify --outfile=dist/app.js",
+    "start": "esbuild app.js --bundle --outfile=dist/app.js --servedir=dist --serve=127.0.0.1:4173"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^6.0.0",
+    "cannon-es": "^0.20.0",
+    "esbuild": "^0.28.2",
+    "lucide": "^1.96.0",
+    "periodic-table": "^0.0.8",
+    "three": "^0.160.0"
+  }
+}

@@ -1,0 +1,429 @@
+.school {
+  font-size: 1rem;
+  line-height: 1.55;
+  --shade: color-mix(in srgb, var(--green) 7%, var(--paper));
+  color: var(--ink);
+}
+.school h1 {
+  font-size: clamp(1.5rem, 3vw, 2.15rem);
+  line-height: 1.25;
+  margin: 12px 0;
+}
+.school h2 {
+  font-size: 1.15rem;
+  line-height: 1.35;
+  letter-spacing: -0.03em;
+}
+.school h3 {
+  margin: 16px 0 4px;
+}
+.school strong {
+  font-size: 1.08rem;
+  letter-spacing: -0.02em;
+  display: block;
+}
+.school small,
+.school time {
+  font-size: 0.875rem;
+  color: var(--mut);
+}
+.school button {
+  font-size: 0.9rem;
+}
+.school [hidden] {
+  display: none;
+}
+.school p {
+  font-weight: 500;
+  max-width: 84ch;
+  margin: 8px 0 14px;
+  overflow-wrap: anywhere;
+}
+.sRow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.sTools {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 14px;
+  margin-bottom: 22px;
+}
+.sFoot {
+  border-top: 1px solid var(--line);
+  margin: 22px 0 8px;
+  padding-top: 16px;
+  font-size: 0.875rem;
+}
+.lessonList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 18px;
+}
+.sPanel {
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  padding: 20px 24px;
+  min-width: 0;
+}
+button.lesson {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 26%;
+  gap: 14px;
+  text-align: start;
+  align-items: center;
+  font-size: 1rem;
+}
+.lesson div {
+  min-width: 0;
+}
+.lesson h2 {
+  margin: 8px 0 6px;
+  font-size: 1.24rem;
+}
+.lesson p {
+  font-size: 1rem;
+  line-height: 1.48;
+  color: var(--mut);
+}
+.lesson b,
+.school a,
+.positive {
+  color: var(--green);
+}
+.lesson:hover {
+  background: var(--paper);
+  border-color: var(--green);
+}
+.mini {
+  text-align: center;
+  background: var(--shade);
+  border-radius: 11px;
+  padding: 12px 8px;
+}
+.mini small {
+  display: block;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.standards,
+.savedLab,
+.work + .work {
+  margin-top: 16px;
+}
+.school summary {
+  font-weight: 800;
+  cursor: pointer;
+}
+.schoolGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(340px, 1fr);
+  gap: 18px;
+}
+.schoolGrid > div {
+  min-width: 0;
+}
+.sGraph {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: 620px;
+  margin: 8px auto;
+  stroke-width: 1;
+}
+.mini .sGraph {
+  margin: 0 auto 6px;
+}
+.vars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  border-block: 1px solid var(--line);
+  padding: 14px 0;
+  margin: 15px 0;
+}
+.vars b,
+.vars small {
+  display: block;
+}
+.sControls {
+  font-size: 1rem;
+  font-weight: 750;
+  color: var(--green);
+  margin: 4px 0 18px;
+}
+.capture {
+  background: var(--shade);
+  padding: 12px;
+  margin: 16px 0;
+  border-radius: 12px;
+  font-weight: 800;
+}
+.sScroll {
+  max-width: 100%;
+  overflow: auto;
+  margin: 10px 0 14px;
+}
+.school table {
+  font:
+    500 0.875rem M,
+    Arial,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.school td,
+.school th {
+  text-align: right;
+  padding: 8px;
+}
+.school td button {
+  padding: 0 4px;
+  font-size: 1.15rem;
+}
+.school label {
+  margin: 15px 0 4px;
+  font-weight: 800;
+}
+.school textarea {
+  resize: vertical;
+  cursor: text;
+  font-size: 1rem;
+  font-weight: 500;
+  min-height: 82px;
+  display: block;
+  margin: 8px 0 12px;
+}
+.school textarea:focus,
+.school input:focus {
+  outline: 2px solid var(--green);
+}
+#sAnswer {
+  flex: 1;
+  width: 120px;
+  min-width: 90px;
+  cursor: text;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  border-radius: 9px;
+  color: var(--ink);
+  font: inherit;
+  padding: 10px;
+}
+.school .formula {
+  margin: 14px 0 10px;
+  font-size: 1.2rem;
+}
+.school .bottom {
+  margin-top: 14px;
+}
+.school .levels {
+  gap: 6px;
+}
+.levels button {
+  padding: 9px;
+  min-width: 46px;
+}
+.school .sQuestion {
+  font-size: 1.13rem;
+  margin: 0 0 20px;
+}
+.sLog {
+  padding: 0;
+  list-style: none;
+}
+.sLog li {
+  display: flex;
+  align-items: baseline;
+  gap: 6px 18px;
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+  flex-wrap: wrap;
+  break-inside: avoid;
+}
+.sLog li div {
+  flex: 1;
+  min-width: min(240px, 100%);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  font-weight: 500;
+}
+.sLog time {
+  font-variant-numeric: tabular-nums;
+}
+.negative {
+  color: #b43d20;
+}
+.dark .negative {
+  color: #ffae86;
+}
+.sDialog {
+  max-width: min(900px, 96vw);
+}
+.sDialog .sRow {
+  margin-bottom: 16px;
+}
+.sDialog #xSchool {
+  font-size: 1.5rem;
+  padding: 0 10px;
+}
+.paperReport p {
+  white-space: pre-wrap;
+}
+.paperReport section {
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+  margin-top: 18px;
+}
+#openLesson {
+  background: var(--paper);
+  color: var(--green);
+}
+@media (max-width: 1070px) {
+  nav {
+    gap: 3px;
+  }
+  header {
+    gap: 10px;
+  }
+  nav button {
+    font-size: 0.8rem;
+    gap: 6px;
+  }
+  .sPanel {
+    padding: 16px;
+  }
+  .schoolGrid {
+    grid-template-columns: minmax(0, 1.2fr) minmax(300px, 1fr);
+  }
+}
+@media (max-width: 870px) {
+  nav button svg {
+    display: none;
+  }
+  .lessonList,
+  .schoolGrid {
+    grid-template-columns: 1fr;
+  }
+  .sTools .end {
+    margin-inline-start: 0;
+  }
+  .sTools {
+    gap: 4px;
+  }
+  .sTools button {
+    padding: 9px;
+  }
+  .sTools .sRow {
+    gap: 5px;
+  }
+  .school h2 {
+    font-size: 1.06rem;
+  }
+  .sRow {
+    gap: 6px;
+  }
+  .school .border {
+    padding: 9px 11px;
+  }
+  .sPanel {
+    padding: 14px;
+  }
+  .sDialog {
+    padding: 12px;
+  }
+  #openLesson {
+    margin-inline-start: 0;
+  }
+}
+@media (max-width: 600px) {
+  nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    height: auto;
+  }
+  nav button {
+    font-size: 0.76rem;
+    overflow-wrap: anywhere;
+    padding: 10px 2px;
+  }
+  nav span {
+    white-space: normal;
+  }
+  .school button {
+    font-size: 0.85rem;
+  }
+  .sTools .sRow {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .school .sTools button {
+    font-size: 0.8rem;
+    padding: 8px;
+  }
+  .school .lesson {
+    gap: 6px;
+    grid-template-columns: minmax(0, 1fr) 25%;
+  }
+  .school .mini {
+    padding: 6px;
+  }
+  .school .lesson p {
+    font-size: 0.94rem;
+  }
+  .school .sGraph text {
+    font-size: 18px;
+  }
+  .school td,
+  .school th {
+    padding: 6px;
+  }
+}
+@media print {
+  body:has(.sDialog[open]) {
+    overflow: visible;
+    background: white;
+    color: black;
+    color-scheme: light;
+  }
+  dialog.sDialog[open] {
+    color: black;
+    max-width: 100%;
+    border: none;
+    overflow: visible;
+    padding: 0;
+    background: white;
+    position: static;
+    margin: 0;
+  }
+  dialog.sDialog::backdrop {
+    background: none;
+  }
+  .sDialog > .sRow {
+    display: none;
+  }
+  .sDialog .sScroll {
+    overflow: visible;
+  }
+  .sDialog .sGraph {
+    max-width: 120mm;
+  }
+  .school td,
+  .school th {
+    padding: 4px;
+    font-size: 9pt;
+  }
+  .school section + section {
+    break-before: page;
+  }
+  .sDialog .sLog li {
+    font-size: 10pt;
+  }
+  .sDialog small,
+  .sDialog time {
+    color: #333;
+  }
+}
